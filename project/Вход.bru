@@ -1,0 +1,22 @@
+meta {
+  name: Вход
+  type: http
+  seq: 6
+}
+
+post {
+  url: 
+{
+    "first_name": "Иван",
+    "second_name": "Петров",
+    "email": "ivan@example.com",
+    "password": "password123",
+    "password_confirmation": "password123"
+http://localhost:8000/api/login
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

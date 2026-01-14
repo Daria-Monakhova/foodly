@@ -1,0 +1,15 @@
+meta {
+  name: посмотреть конкретный план
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:8000/api/meal-plans/1
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

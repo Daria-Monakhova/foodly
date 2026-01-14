@@ -1,0 +1,26 @@
+meta {
+  name: Регистрация
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:8000/api/register
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "first_name": "Иван",
+      "second_name": "Петров",
+      "email": "pk08@mail.ru",
+      "password": "password123",
+      "password_confirmation": "password123"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,15 @@
+meta {
+  name: все пользователи
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:8000/api/users
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,26 @@
+meta {
+  name: создать план для юзера
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8000/api/meal-plans
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "date": "2025-11-11",
+      "day_of_week": "thursday", 
+      "meal_type": "lunch",
+      "recipe_id": 1,
+      "user_id": 5
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

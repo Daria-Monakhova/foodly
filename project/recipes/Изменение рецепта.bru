@@ -1,0 +1,27 @@
+meta {
+  name: Изменение рецепта
+  type: http
+  seq: 2
+}
+
+put {
+  url: http://localhost:8000/api/recipes/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "name" : "Плов",
+      "description": "Сочное мясо", 
+      "instructions": "Вам потребуется", 
+      "cook_time":"30",
+      "servings":"2",
+      "image_url": "",
+      "category_id": ""
+  }
+}
+
+settings {
+  encodeUrl: true
+}

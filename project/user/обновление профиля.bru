@@ -1,0 +1,23 @@
+meta {
+  name: обновление профиля
+  type: http
+  seq: 6
+}
+
+put {
+  url: http://localhost:8000/api/users/1/profile
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "first_name": "НовоеИмя",
+      "second_name": "НоваяФамилия",
+      "email": "newemail@example.com"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

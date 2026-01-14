@@ -1,0 +1,15 @@
+meta {
+  name: Вывести всё
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8000/api/recipes
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
